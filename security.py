@@ -1,9 +1,9 @@
 from passlib.context import CryptContext
 
-#define Hasing Algorithms
-pwd_context = CryptContext(schemes=["bcrypt"],deprecated="auto")
+# define hashing algorithms
+pwd_context = CryptContext(schemes=["bcrypt_sha256"], deprecated="auto")
 
-def hash_password(password:str)->str:
+def hash_password(password: str) -> str:
     # hash a plain text password
     return pwd_context.hash(password)
 

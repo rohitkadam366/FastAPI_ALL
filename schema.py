@@ -9,8 +9,6 @@ class Blog(BaseModel):
         from_attributes  = True
 
 
-    # city : str
-
 class UserCreate(BaseModel):
     id:int
     name:str
@@ -18,6 +16,7 @@ class UserCreate(BaseModel):
     password:str
     class Config:
         from_attributes  = True
+
 
 class showUserCreate(BaseModel):
     id:int
@@ -40,13 +39,18 @@ class UserLogin(BaseModel):
     class Config:
         from_attributes = True
 
+
+
 class Token(BaseModel):
     access_token: str
     token_type: str
 
 
+# class TokenData(BaseModel):
+#     username: Optional[str]=None
+
 class TokenData(BaseModel):
-    username: Optional[str]=None
+    email: Optional[str] = None
 
 
 
